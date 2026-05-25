@@ -1,0 +1,46 @@
+{
+  "name": "@a1local/adpages-vercel-deployment-audit",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Local-first Vercel build-step audit for static AdPages and local-service landing pages.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://a1local.com.au/extensions/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/a1local/adpages-vercel-deployment-audit.git"
+  },
+  "bugs": {
+    "url": "https://a1local.com.au/extensions/support/"
+  },
+  "bin": {
+    "adpages-vercel-audit": "bin/adpages-vercel-audit.mjs"
+  },
+  "keywords": [
+    "adpages",
+    "vercel",
+    "deployment",
+    "landing-page",
+    "local-seo",
+    "static-site",
+    "qa"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "scripts",
+    "examples",
+    "marketplace",
+    "CHANGELOG.md",
+    "README.md",
+    "PRIVACY.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node --check bin/adpages-vercel-audit.mjs && node --check src/audit.mjs && node --check scripts/check.mjs && node scripts/check.mjs",
+    "smoke": "node bin/adpages-vercel-audit.mjs --scan-path examples/site --report-path examples/reports/adpages-vercel-audit.json --fail-on never"
+  }
+}

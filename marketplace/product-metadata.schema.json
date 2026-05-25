@@ -1,0 +1,39 @@
+{
+  "$schema": "https://vercel.com/api/v1/integrations/marketplace/metadata-schema",
+  "type": "object",
+  "properties": {
+    "scanPath": {
+      "type": "string",
+      "title": "Static output path",
+      "description": "Directory or HTML file to inspect after the Vercel build command completes.",
+      "default": "dist",
+      "ui:control": "input"
+    },
+    "failOn": {
+      "type": "string",
+      "title": "Fail build on",
+      "description": "Controls whether the audit should fail the build when issues are found.",
+      "enum": ["never", "error", "warning"],
+      "default": "never",
+      "ui:control": "select"
+    },
+    "maxPages": {
+      "type": "number",
+      "title": "Maximum pages",
+      "description": "Maximum number of HTML files to inspect in one build.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 500,
+      "ui:control": "input"
+    },
+    "writeReport": {
+      "type": "boolean",
+      "title": "Write JSON report",
+      "description": "When enabled, write a local JSON report file during the build.",
+      "default": true,
+      "ui:control": "toggle"
+    }
+  },
+  "additionalProperties": false,
+  "required": []
+}

@@ -1,0 +1,13 @@
+{
+  "name": "adpages-vercel-deployment-audit-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p dist && cp -R site/. dist/",
+    "adpages:vercel-audit": "adpages-vercel-audit --scan-path dist --report-path adpages-vercel-deployment-audit.json --fail-on never",
+    "vercel-build": "npm run build && npm run adpages:vercel-audit"
+  },
+  "devDependencies": {
+    "@adpages/vercel-deployment-audit": "0.1.0"
+  }
+}

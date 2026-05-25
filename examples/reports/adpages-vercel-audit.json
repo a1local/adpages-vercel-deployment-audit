@@ -1,0 +1,155 @@
+{
+  "tool": "@adpages/vercel-deployment-audit",
+  "version": "0.1.0",
+  "platform": "vercel",
+  "mode": "local-static-html",
+  "createdAt": "2026-05-25T07:35:05.474Z",
+  "vercel": {
+    "environment": "",
+    "deploymentUrl": "",
+    "productionUrl": "",
+    "gitProvider": "",
+    "gitRepoOwner": "",
+    "gitRepoSlug": "",
+    "gitCommitSha": ""
+  },
+  "options": {
+    "scanPath": "examples/site",
+    "reportPath": "examples/reports/adpages-vercel-audit.json",
+    "maxPages": 50,
+    "failOn": "never"
+  },
+  "totals": {
+    "pass": 15,
+    "warning": 0,
+    "error": 0,
+    "scannedPages": 1,
+    "averageScore": 100
+  },
+  "pages": [
+    {
+      "file": "examples/site/index.html",
+      "title": "Emergency Plumbing Perth | Northbridge Plumbing Co",
+      "metaDescription": "Book a local Perth plumber for urgent leaks, burst pipes, hot water faults, and blocked drains with same-day response across inner Perth suburbs.",
+      "h1": [
+        "Emergency plumber in Perth"
+      ],
+      "canonical": "https://www.northbridgeplumbing.test/emergency-plumbing-perth",
+      "signals": {
+        "cta": [
+          "Call 08 6111 2222",
+          "Get quote",
+          "Request same-day help",
+          "1 form"
+        ],
+        "local": [
+          "phone link",
+          "phone number",
+          "service area text",
+          "local schema"
+        ],
+        "tracking": [
+          "Google Tag Manager",
+          "Google Ads"
+        ],
+        "schema": [
+          "JSON-LD",
+          "schema.org",
+          "LocalBusiness",
+          "PostalAddress"
+        ],
+        "placeholder": [],
+        "brokenResources": []
+      },
+      "checks": [
+        {
+          "id": "title",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "title-length",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "meta-description",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "meta-description-length",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "single-h1",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "viewport",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "canonical",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "canonical-domain",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "cta",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "local-contact",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "schema",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "tracking",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "image-alt",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "placeholder-content",
+          "status": "pass",
+          "message": "OK"
+        },
+        {
+          "id": "local-assets",
+          "status": "pass",
+          "message": "OK"
+        }
+      ],
+      "score": 100,
+      "totals": {
+        "pass": 15,
+        "warning": 0,
+        "error": 0
+      }
+    }
+  ],
+  "notes": [
+    "Static HTML only; client-side JavaScript is not executed.",
+    "All checks run against local files in the Vercel build workspace.",
+    "Tracking checks detect common markers and do not prove that conversions fire.",
+    "Broken asset checks are file-system based and may warn on clean URL routes handled outside the static output."
+  ]
+}
